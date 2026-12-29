@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stärkenspiegel</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500&display=swap">
+<style>
+:root{color-scheme:light;--t:#1f2d3d;--b:#4295d7;--l:#cfe4f5}
+*{box-sizing:border-box;hyphens:manual;-webkit-hyphens:manual}
+body{margin:0;background:#fff;color:var(--t);font:400 1rem/1.7 Poppins,system-ui,sans-serif;overflow-wrap:anywhere}
+.w{max-width:680px;margin:auto;padding:40px 20px 72px}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px}
+h1,h2{font-weight:300;font-size:1.5rem;line-height:1.35;margin:0}
+h2{margin-bottom:16px}
+h3{font-weight:500;font-size:1rem;margin:0}
+h1,h2,h3{text-wrap:balance}
+p,.m,.q,.info,.freq{text-wrap:pretty}
+p{margin:8px 0}
+.m,.info,.tag{font-size:.85rem}
+.card{border-top:1px solid var(--l);padding:40px 0 16px;margin-top:40px}
+button{font:400 1rem/1.5 Poppins,system-ui,sans-serif;color:var(--b);background:none;border:0;padding:8px 0;cursor:pointer;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
+button[aria-pressed=true]{font-weight:500;text-decoration-thickness:2px}
+button:focus-visible{outline:1px solid var(--b);outline-offset:3px}
+button:disabled{opacity:.4;cursor:default}
+.row,.nav{display:flex;flex-wrap:wrap;gap:8px 28px}
+.nav{justify-content:space-between;margin-top:32px}
+.opt{margin:8px 0 28px}
+.opt button{display:flex;justify-content:center;width:100%;padding:11px 0;text-decoration:none;color:var(--t);border-bottom:1px solid var(--l)}
+.opt button span{width:155px;text-align:left}
+.opt button[aria-pressed=true]{color:var(--b);border-bottom-color:var(--b)}
+.q{font-size:1.2rem;margin:0 0 20px}
+.ch{margin-bottom:14px}
+.lab{display:flex;justify-content:space-between;gap:12px;font-weight:500}
+.avg{font-weight:500}
+.bar{height:3px;background:var(--l);margin:8px 0 22px}
+.bar i{display:block;height:100%;background:var(--b)}
+.s{border-left:1px solid var(--l);padding-left:16px;margin-top:24px}
+.tag{border:1px solid var(--l);padding:4px 12px;border-radius:20px}
+.info{border:1px solid var(--l);border-radius:8px;padding:12px 14px;margin-bottom:16px}
+.hint{margin:32px 0 18px}
+.areas{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px}
+.areas li{padding:10px 0;border-bottom:1px solid var(--l);text-wrap:balance}
+@media(max-width:520px){.areas{grid-template-columns:1fr}}
+.lab span:last-child{flex:none;white-space:nowrap}
+.s p,p.m,.hint,#note{text-wrap:balance}
+.intro{margin:0 0 40px}
+.mb{display:none}
+@media(max-width:599px){.mb{display:inline}}
+@media(max-width:599px){.lab{min-height:3.4em}}
+</style>
+</head>
+<body>
+<div class="w">
+<header><div class="brand"><svg width="36" height="36" viewBox="0 0 36 36" fill="none" stroke="#309fe4" stroke-width="1" aria-hidden="true"><circle cx="18" cy="14" r="11"/><path d="M18 25v8M12 33h12M12 14l4 4 8-9"/></svg><h1 id="title"></h1></div>
+<div class="row" role="group" aria-label="Language"><button id="de">DE</button><button id="en">EN</button></div></header>
+<p class="m" id="note"></p>
+<main id="app"></main>
+</div>
+<script>
+// [Name DE, Name EN, Frage1 DE, EN, Frage2 DE, EN, Stärke DE, EN, Mehrwert DE, EN, Entlastung DE, EN]
+const D=[
+["Vernetztes Denken","Connected thinking",
+"Ich sehe Zusammenhänge zwischen Themen, die scheinbar nichts miteinander zu tun haben.","I see links between topics that seem unrelated.",
+"Bei einem Problem habe ich das ganze System mit seinen Wechselwirkungen im Blick.","When facing a problem, I consider the whole system and its interactions.",
+"Vernetztes Systemdenken","Connected systems thinking",
+"Alltag: Folgen früh mitdenken. Beruf: Schnittstellen, Strategie und Ursachenanalyse.","Daily life: anticipate consequences. Work: interfaces, strategy and root-cause analysis.",
+"Gedanken als Skizze oder Mindmap auslagern.","Offload thoughts into a sketch or mind map."],
+["Wissensdrang & Metakognition","Curiosity & metacognition",
+"Ich will verstehen, warum etwas so ist, und grabe freiwillig tiefer.","I want to understand why things are as they are and dig deeper by choice.",
+"Ich beobachte, wie ich denke und lerne, und passe meine Strategie an.","I notice how I think and learn, and adjust my strategy.",
+"Hohe Metakognition","Strong metacognition",
+"Alltag: aus Erfahrungen gezielt lernen. Beruf: Einarbeitung, Recherche, Prozessverbesserung.","Daily life: learn deliberately from experience. Work: onboarding, research, process improvement.",
+"Offene Fragen auf einer Liste parken.","Park open questions on a list."],
+["Sensorische Reizverarbeitung","Sensory processing",
+"Ich bemerke feine Unterschiede bei Geräuschen, Licht, Gerüchen oder Texturen.","I notice subtle differences in sound, light, smell or texture.",
+"Kleine Veränderungen in meiner Umgebung fallen mir früh auf.","I spot small changes in my surroundings early.",
+"Kontextsensible Wahrnehmung","Context-sensitive perception",
+"Alltag: Störungen früh erkennen. Beruf: Qualitätsprüfung, Gestaltung, Sicherheit.","Daily life: catch problems early. Work: quality control, design, safety.",
+"Reize dosieren: Gehörschutz, weiches Licht, ruhiger Platz.","Manage input: ear protection, soft light, a quiet spot."],
+["Soziale Verarbeitung","Social processing",
+"Ich nehme Stimmungen und Untertöne in Gruppen wahr.","I pick up on moods and undertones in groups.",
+"Ich denke sorgfältig darüber nach, was andere meinen und brauchen.","I think carefully about what others mean and need.",
+"Reflektiertes soziales Gespür","Reflective social insight",
+"Alltag: verlässlich zuhören. Beruf: Beratung, Vermittlung, Nutzerperspektive.","Daily life: listen reliably. Work: advising, mediation, user perspective.",
+"Nachfragen statt deuten und Gruppenzeit begrenzen.","Ask instead of guessing, and limit group time."],
+["Masking & Rebound","Masking & rebound",
+"Ich passe Mimik, Tonfall oder Verhalten bewusst an, um nicht aufzufallen.","I consciously adjust expressions, tone or behaviour to avoid standing out.",
+"Nach sozialen Situationen oder einem langen Arbeitstag, in denen ich mich stark angepasst habe, bin ich erschöpft und muss mich zurückziehen.","After social situations or a long workday where I had to consciously adapt or mask, I feel exhausted and need to withdraw.",
+"","","","",
+"Einen Ort oder Menschen wählen, bei dem du dich nicht anpassen musst, und Pufferzeit einplanen.","Choose a place or person where you need not adapt, and schedule buffer time."],
+["Selbstregulation","Self-regulation",
+"Ich merke, wann ich mich überlaste, und steuere gegen.","I notice when I am overloading and counteract it.",
+"Nach Stress oder Anspannung weiß ich, was mich beruhigt, und kann es im Alltag auch anwenden.","After stress or tension, I know what calms me down and can actually use it in everyday life.",
+"Bewusste Selbststeuerung","Deliberate self-regulation",
+"Alltag: stabil durch volle Tage. Beruf: besonnen in kritischen Phasen.","Daily life: steady through full days. Work: level-headed in critical phases.",
+"Ein kurzes persönliches Stopp-Signal festlegen.","Define a short personal stop signal."],
+["Routinen","Routines",
+"Ich baue mir Abläufe, die mir den Alltag erleichtern.","I build routines that make daily life easier.",
+"Ich halte bewährte Strukturen verlässlich ein.","I reliably stick to structures that work.",
+"Verlässliche Struktur","Dependable structure",
+"Alltag: weniger Entscheidungsstress. Beruf: Standards, Dokumentation, Verlässlichkeit.","Daily life: less decision fatigue. Work: standards, documentation, reliability.",
+"Für Planänderungen eine einfache Ersatzroutine haben.","Keep a simple backup routine for changed plans."],
+["Kommunikation","Communication",
+"Ich drücke mich präzise aus und achte auf genaue Bedeutungen.","I express myself precisely and care about exact meaning.",
+"Ich kann Komplexes verständlich erklären, mündlich oder schriftlich.","I can explain complex things clearly, spoken or written.",
+"Präzise Kommunikation","Precise communication",
+"Alltag: weniger Missverständnisse. Beruf: Anleitungen, Fachtexte, Wissensvermittlung.","Daily life: fewer misunderstandings. Work: guides, technical writing, teaching.",
+"Wichtiges schriftlich klären dürfen.","Allow yourself to settle important points in writing."],
+["Körperwahrnehmung","Body awareness",
+"Ich merke rechtzeitig Hunger, Durst, Müdigkeit oder Anspannung.","I notice hunger, thirst, tiredness or tension in time.",
+"Ich nutze Körpersignale für Entscheidungen über Pausen und Grenzen.","I use body signals to decide on breaks and limits.",
+"Feines Körpergespür","Attuned body awareness",
+"Alltag: Grenzen früh wahren. Beruf: Kräfte nachhaltig einteilen.","Daily life: protect limits early. Work: pace energy sustainably.",
+"Sanfte Erinnerungen für Trinken, Essen und Pausen setzen.","Set gentle reminders for drinking, eating and breaks."],
+["Exekutive Funktionen & Hyperfokus","Executive function & hyperfocus",
+"Bei interessanten Themen kann ich mich lange und tief konzentrieren.","With interesting topics I can concentrate long and deeply.",
+"Wenn ich mich intensiv in ein Thema oder eine Aufgabe vertiefe, erkenne ich Muster und Details, die leicht übersehen werden.","When I am deeply immersed in a topic or task, I spot patterns and details that are easy to miss.",
+"Hyperfokus & Tiefen-Mustererkennung","Hyperfocus & deep pattern recognition",
+"Alltag: Vorhaben gründlich durchdringen. Beruf: Analyse, Fehlersuche, Spezialthemen.","Daily life: master projects thoroughly. Work: analysis, debugging, specialist topics.",
+"Wecker für Ausstieg und nächsten Schritt notieren.","Set an exit alarm and note the next step."],
+["Äußere Funktion vs. innerer Aufwand","Outward function vs. inner effort",
+"Andere nehmen mich im Alltag oder Job als entspannt und belastbar wahr, obwohl mich das äußere Funktionieren innerlich extrem viel Energie kostet.","Others perceive me as relaxed and resilient in daily life or at work, even though functioning on the outside costs me a huge amount of inner energy.",
+"Ich erfülle Erwartungen auch dann, wenn meine Reserven knapp sind.","I meet expectations even when my reserves are low.",
+"","","","",
+"Aufwand sichtbar machen und eine Sache vereinfachen oder abgeben.","Make the effort visible and simplify or hand over one thing."],
+["Erholung","Recovery",
+"Ich weiß, was mir wirklich Energie zurückgibt.","I know what truly restores my energy.",
+"Ich plane Erholung ein und nehme sie mir auch.","I plan recovery time and actually take it.",
+"Kluges Energiemanagement","Smart energy management",
+"Alltag: schneller wieder handlungsfähig. Beruf: dauerhaft leistungsfähig bleiben.","Daily life: bounce back sooner. Work: stay capable long term.",
+"Erholung wie einen festen Termin behandeln.","Treat recovery like a fixed appointment."]];
+const L={
+de:{saved:"Gespeichert ✓",ch:"Wie viel innere Kraft oder Anpassung (Masking) kostet dich diese Situation im Alltag, selbst wenn du sie nach außen gut bewältigst?",t:"Stärkenspiegel",intro:"24 Fragen zu deinem Alltag,<br>in deinem Tempo.",areas:"Diese 12 Bereiche werden beleuchtet",go:"Test starten",mask:"Masking = das bewusste oder unbewusste Unterdrücken eigener Impulse, Mimik oder Reaktionen, um nach außen „unauffällig“ zu wirken – was viel innere Energie kostet.",grow:"Entlastung & Entwicklung im Alltag",grown:"Konstruktive Ansatzpunkte statt Defizit-Denken – wähle für den Anfang einen Impuls aus, der deinen Alltag spürbar leichter macht.",n:"Ein niedrigschwelliges Werkzeug zur Selbstreflexion und für Stärken. Keine medizinische Diagnose. Kein Zeitlimit.",q:"Frage",of:"von",f:"Wie oft trifft das zu?",s:["Nie","Sehr selten","Selten","Manchmal","Oft","Sehr oft"],c:"Innerer Energieaufwand (optional)",cl:["Niedrig","Mittel","Hoch"],back:"Zurück",next:"Weiter",res:"Auswertung",prof:"Dein Profil",top:"Deine Top 5 Cognitive & Everyday Strengths",topn:"Nach Häufigkeit berechnet. Bei Gleichstand haben aktive kognitive Stärken Vorrang.",none:"Noch keine Stärke ab einem Durchschnitt von 3. Das sagt nichts über deinen Wert aus.",en:"Energie- & Masking-Spiegel",avg:"Durchschnittlicher Energieaufwand",outof:"von 3.0",scale:"Skala: 1 = Niedrig · 2 = Mittel · 3 = Hoch",why:["Niedriger innerer Energieaufwand – dieser Bereich läuft für dich im Alltag vergleichsweise kräfteschonend ab.", "Mittlerer innerer Energieaufwand – dieser Bereich kostet dich je nach Tagesform und Umfeld spürbar Energie.", "Hoher innerer Energieaufwand in diesem Bereich – das Bewältigen oder bewusste Anpassen kostet dich hier im Alltag besonders viel Kraft."],shown:"Abgebildet werden alle Bereiche, bei denen du im Test deinen inneren Energieaufwand (Niedrig, Mittel oder Hoch) bewertet hast – sortiert nach deinem persönlichen Kraftaufwand im Alltag.",no:"Keine Kosten angegeben.",tips:"Entlastungs-Impulse",low:"Keiner der bewerteten Bereiche zeigt erhöhte Kosten.",re:"Antworten ändern",nw:"Neu starten",sure:"Wirklich löschen?"},
+en:{saved:"Saved ✓",ch:"How much inner energy or conscious adaptation (masking) does this situation cost you in daily life, even if you handle it well on the outside?",t:"Strengths Mirror",intro:"24 questions about your everyday life,<br>at your own pace.",areas:"The 12 areas covered",go:"Start the test",mask:"Masking = consciously or unconsciously suppressing natural impulses, facial expressions, or reactions to appear “unremarkable” on the outside—which drains significant inner energy.",grow:"Everyday Relief & Personal Growth",grown:"Constructive starting points instead of deficit thinking—pick one impulse to make your daily routine noticeably lighter.",n:"A low-threshold tool for self-reflection and strengths. Not a medical diagnosis. No time limit.",q:"Question",of:"of",f:"How often does this apply?",s:["Never","Very rarely","Rarely","Sometimes","Often","Very often"],c:"Inner Energy Cost (optional)",cl:["Low","Medium","High"],back:"Back",next:"Next",res:"Results",prof:"Your profile",top:"Your top 5 cognitive & everyday strengths",topn:"Calculated from frequency. In a tie, active cognitive strengths come first.",none:"No strength with an average of 3 or more yet. This says nothing about your worth.",en:"Energy & masking mirror",avg:"Average Energy Effort",outof:"out of 3.0",scale:"Scale: 1 = Low · 2 = Medium · 3 = High",why:["Low inner energy effort in this area – in daily life it runs in a comparatively energy-saving way for you.", "Medium inner energy effort in this area – depending on the day and your surroundings, it costs you noticeable energy.", "High inner energy effort in this area – coping or consciously adapting takes a particularly large amount of your energy in daily life."],shown:"Displayed below are all areas where you rated your inner energy effort (Low, Medium, or High) during the test—sorted by how much energy they cost you in daily life.",no:"No costs entered.",tips:"Relief prompts",low:"None of the rated areas shows elevated cost.",re:"Edit answers",nw:"Start over",sure:"Really delete?"}};
+// Wachstumsimpulse je Bereich [DE, EN]
+const G=[
+[
+"Viele Zusammenhänge gleichzeitig im Kopf zu halten, kann unübersichtlich werden. Nimm dir ein aktuelles Thema, notiere drei Einflussfaktoren und verbinde sie mit Pfeilen. Markiere dann die eine Stelle, an der du zuerst ansetzt.",
+"Holding many connections in your head at once can get confusing. Take a current issue, note three factors and link them with arrows. Then mark the one place where you will start."
+],
+[
+"Im vollen Alltag bleibt oft wenig Raum, um Fragen nachzugehen oder das eigene Lernen zu betrachten. Halte abends zwei Minuten fest, was dir heute beim Verstehen geholfen hat. Nutze genau das bei der nächsten neuen Aufgabe.",
+"A busy day often leaves little room to follow questions or look at how you learn. In the evening, take two minutes to note what helped you understand something. Use exactly that for your next new task."
+],
+[
+"Geräusche, Licht und Bewegung können sich über den Tag summieren, auch wenn du sie einzeln gut aushältst. Plane vor dem Kippen feste Reizpausen von fünf bis zehn Minuten ein. Nutze Kopfhörer oder eine ruhige Ecke als Filter.",
+"Noise, light and movement can add up over the day, even if each one is manageable. Plan fixed sensory breaks of five to ten minutes before it gets too much. Use headphones or a quiet corner as a filter."
+],
+[
+"Stimmungen zu lesen und Absichten zu deuten, kann viel Kraft binden. Stell im nächsten Gespräch eine offene Rückfrage wie „Was brauchst du gerade von mir?“. So musst du weniger raten.",
+"Reading moods and interpreting intentions can take a lot of energy. In your next conversation, ask an open question such as “What do you need from me right now?”. That leaves less to guess."
+],
+[
+"Wenn du dich im Job oder unter Menschen stark anpasst, läuft dein Nervensystem unbemerkt auf Hochtouren. Plane direkt nach solchen Phasen bewusst 15–20 Minuten komplette Reiz- und Anforderungspause ein (ohne Gespräche, Nachrichten oder To-dos), damit dein System herunterfahren kann, bevor die Erschöpfung kippt.",
+"When you adapt heavily at work or around people, your nervous system runs at full speed without you noticing. Right after such phases, plan 15–20 minutes completely free of input and demands (no conversations, messages or to-dos). This lets your system wind down before exhaustion tips over."
+],
+[
+"Anspannung baut sich oft unbemerkt auf und wird erst spät spürbar. Lege eine Sofortmaßnahme fest, etwa fünf langsame Atemzüge oder kurz an die frische Luft gehen. Übe sie zuerst in ruhigen Momenten, damit sie unter Stress abrufbar ist.",
+"Tension often builds up unnoticed and is only felt late. Choose one instant action, such as five slow breaths or stepping into fresh air. Practise it in calm moments first so it is available under stress."
+],
+[
+"Ohne vertraute Abläufe kostet jede kleine Entscheidung zusätzliche Kraft. Starte mit einer Mini-Routine von zwei Minuten, die du an etwas Festes knüpfst, etwa den ersten Kaffee. Erweitere sie erst, wenn sie sich leicht anfühlt.",
+"Without familiar routines, every small decision costs extra energy. Start with a two-minute routine tied to something fixed, such as your first coffee. Expand it only once it feels easy."
+],
+[
+"Wichtige Anliegen gehen in Gesprächen leicht unter oder werden anders verstanden als gemeint. Notiere vorher deinen Kernpunkt in einem Satz. Schick ihn bei Bedarf zusätzlich schriftlich.",
+"Important points can easily get lost in conversation or be understood differently than intended. Write your main point in one sentence beforehand. If needed, send it in writing as well."
+],
+[
+"In konzentrierten oder vollen Phasen werden Hunger, Durst und Anspannung leicht überhört. Stell drei Erinnerungen am Tag ein und prüfe dabei kurz: Was braucht mein Körper gerade? Setz eine Sache davon sofort um.",
+"During focused or busy phases, hunger, thirst and tension are easily missed. Set three reminders a day and briefly check what your body needs. Act on one of those things right away."
+],
+[
+"Der Einstieg in eine Aufgabe oder der Wechsel aus tiefer Konzentration kann schwerfallen. Schreib vor dem Start den ersten Schritt auf und stell einen Wecker auf 25 Minuten. Notiere beim Klingeln, wo du weitermachst.",
+"Getting started on a task, or switching out of deep focus, can be hard. Before you begin, write down the first step and set a 25-minute timer. When it rings, note where to pick up."
+],
+[
+"Nur weil du eine Aufgabe zuverlässig erledigst, heißt das nicht, dass sie dich wenig Kraft kostet. Übe in dieser Woche bewusst, bei mindestens einer Aufgabe transparent zu sagen, wie viel Vorlauf oder Ruhe du dafür brauchst – oder vereinfache den Ablauf durch klare Checklisten und feste Zeitfenster.",
+"Doing a task reliably does not mean it costs you little energy. This week, for at least one task, say openly how much lead time or quiet you need. Or simplify the process with clear checklists and fixed time slots."
+],
+[
+"Erholung rutscht schnell ans Ende der Liste und fällt dann aus. Trag diese Woche zwei kurze Erholungszeiten wie feste Termine ein. Wähle dafür etwas, das dir nachweislich Kraft zurückgibt.",
+"Recovery easily slides to the bottom of the list and then gets dropped. This week, book two short recovery slots like fixed appointments. Fill them with something you know restores your energy."
+]
+];
+// Bei Masking (4) und innerem Aufwand (10) bedeutet ein hoher Wert Belastung
+function growth(r){
+const n=r.map((o,k)=>{const load=k==4||k==10,val=load?(o.score>=3?o.score/5:0):(k!=2&&o.score<3?(5-o.score)/5:0);return{o,k,need:Math.max(val,o.cost>=2?(o.cost-1)/2:0)}});
+const out=n.filter(a=>a.need).sort((a,b)=>b.need-a.need).slice(0,3);
+if(out.length<2)out.push(...n.filter(a=>!a.need&&![2,4,10].includes(a.k)).sort((a,b)=>a.o.score-b.o.score).slice(0,2-out.length));
+return out}
+let started=false,lang="de",i=0,done=false,A=[],C=[];
+const $=id=>document.getElementById(id),x=()=>lang=="de"?0:1;
+const btn=(a,v,t,on,off)=>`<button data-a="${a}" data-v="${v}" ${on!==undefined?`aria-pressed="${on}"`:""} ${off?"disabled":""}>${t}</button>`;
+// Mobil: mehrteilige Namen nach "&" bzw. "vs.", sonst am letzten Leerzeichen umbrechen
+const split=n=>/(&|vs\.) /.test(n)?n.replace(/(&|vs\.) /,'$1<br class="mb"> '):n.replace(/ (?=\S+$)/,'<br class="mb"> ');
+const bar=(n,v,max,txt,sub)=>`<div class="lab"><span>${split(n)}</span><span>${txt}</span></div>${sub?`<div class="m">${sub}</div>`:""}<div class="bar"><i style="width:${v/max*100}%"></i></div>`;
+function data(){return D.map((d,k)=>{const c=[C[2*k],C[2*k+1]].filter(Boolean);return{d,score:(A[2*k]+A[2*k+1])/2,cost:c.length?c.reduce((a,b)=>a+b)/c.length:null}})}
+const PRIO=[0,1,7,9,5,3,6,8,11,2];
+const rank=o=>PRIO.indexOf(D.indexOf(o.d));
+// Bei Gleichstand: Masking, Sensorik, innerer Aufwand zuerst
+const burden=o=>{const p=[4,2,10].indexOf(D.indexOf(o.d));return p<0?3:p};
+const topStrengths=r=>r.filter(o=>o.d[6]&&o.score>=3).sort((a,b)=>b.score-a.score||rank(a)-rank(b)).slice(0,5);
+const costName=v=>L[lang].cl[Math.round(v)-1];
+// Die letzten zwei Wörter zusammenhalten (keine Witwen)
+function noWidows(){document.querySelectorAll("p,h2,h3,li").forEach(el=>{const n=el.lastChild;if(n&&n.nodeType==3)n.textContent=n.textContent.replace(/(\S+) (\S+)\s*$/,(m,a,b)=>a.length+b.length<28?a+"\u00a0"+b:m)})}
+function render(){
+draw();noWidows();
+}
+function draw(){
+const l=L[lang],e=x();document.documentElement.lang=lang;document.title=l.t;
+$("title").textContent=l.t;$("note").textContent=l.n;
+for(const k of["de","en"])$(k).setAttribute("aria-pressed",k==lang);
+if(!started){
+$("app").innerHTML=`<div class="card"><p class="intro">${l.intro}</p><h2>${l.areas}</h2><ul class="areas">${D.map(d=>`<li>${d[e]}</li>`).join("")}</ul><div class="nav">${btn("go",0,l.go)}</div></div>`;
+return}
+if(!done){
+const d=D[i>>1];
+$("app").innerHTML=`<div class="card"><div class="m">${l.q} ${i+1} ${l.of} 24, ${d[e]}</div><div class="bar"><i style="width:${(i+1)/24*100}%"></i></div>
+<p class="q">${d[2+2*(i%2)+e]}</p>${i>>1==4?`<p class="info">${l.mask}</p>`:""}<div class="freq">${l.f}</div><div class="opt">${l.s.map((s,v)=>btn("a",v,`<span>${v} · ${s}</span>`,A[i]===v)).join("")}</div>
+<div>${l.c}</div><p class="m ch">${l.ch}</p><div class="row">${l.cl.map((s,v)=>btn("c",v+1,s,C[i]==v+1)).join("")}</div>
+<div class="nav">${btn("back",0,l.back,undefined,!i)}${btn("next",0,i<23?l.next:l.res,undefined,A[i]===undefined)}</div></div>`;
+return}
+const r=data(),t=topStrengths(r),rated=r.filter(o=>o.cost);
+$("app").innerHTML=`<section class="card"><h2>${l.prof}</h2>${r.map(o=>bar(o.d[e],o.score,5,o.score.toFixed(1)+" / 5")).join("")}</section>
+<section class="card"><h2>${l.top}</h2><p class="m">${l.topn}</p>${t.length?t.map(o=>`<div class="s"><h3>${o.d[6+e]}</h3><p>${o.d[8+e]}</p></div>`).join(""):`<p>${l.none}</p>`}</section>
+<section class="card"><h2>${l.grow}</h2><p class="m">${l.grown}</p>${growth(r).map(a=>`<div class="s"><h3>${a.o.d[e]}</h3><p>${G[a.k][e]}</p></div>`).join("")}</section>
+<section class="card"><h2>${l.en}</h2><p class="info">${l.mask}</p>${`<p class="avg">${l.avg}: ${(rated.length?rated.reduce((a,o)=>a+o.cost,0)/rated.length:0).toFixed(1)} ${l.outof}</p><p class="m">${l.scale}</p><p style="margin-bottom:16px">${l.shown}</p>`+[...rated].sort((a,b)=>b.cost-a.cost||burden(a)-burden(b)).map(o=>bar(o.d[e],o.cost,3,costName(o.cost),l.why[Math.round(o.cost)-1])).join("")}</section>
+<p class="m hint">${l.n}</p><div class="row actions">${btn("txt",0,"Export TXT")}${btn("json",0,"Export JSON")}${btn("edit",0,l.re)}${btn("new",0,l.nw)}</div>`;
+}
+function save(type){
+const l=L[lang],e=x(),r=data(),t=topStrengths(r);
+const o={title:l.t,note:l.n,date:new Date().toISOString().slice(0,10),
+profile:r.map(o=>({area:o.d[e],score:o.score,cost:o.cost})),
+strengths:t.map(o=>({name:o.d[6+e],value:o.d[8+e]})),
+maskingNote:l.mask,
+growth:growth(r).map(a=>({area:a.o.d[e],tip:G[a.k][e]})),
+answers:A.map((a,k)=>({question:D[k>>1][2+2*(k%2)+e],frequency:a,cost:C[k]||null}))};
+const txt=[o.title+" ("+o.date+")",o.note,"",l.prof,...o.profile.map(p=>`${p.area}: ${p.score}/5${p.cost?`, ${l.avg}: ${p.cost}/3`:""}`),"",l.top,...o.strengths.map(s=>`- ${s.name}: ${s.value}`),"",l.grow,...o.growth.map(g=>`- ${g.area}: ${g.tip}`),"",o.maskingNote].join("\n");
+const u=URL.createObjectURL(new Blob([type=="json"?JSON.stringify(o,null,2):txt],{type:type=="json"?"application/json":"text/plain;charset=utf-8"}));
+const a=document.createElement("a");a.href=u;a.download=(lang=="de"?"staerkenspiegel.":"strengths-mirror.")+type;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),1000);
+}
+document.addEventListener("click",ev=>{
+const b=ev.target.closest("button");if(!b)return;
+if(b.id){lang=b.id;return render()}
+const a=b.dataset.a,v=+b.dataset.v;
+if(a=="txt"||a=="json"){save(a);b.textContent=L[lang].saved;setTimeout(()=>b.textContent="Export "+a.toUpperCase(),1500);return}
+if(a=="go")started=true;
+if(a=="a")A[i]=v;
+if(a=="c")C[i]=C[i]==v?undefined:v;
+if(a=="back")i--;
+if(a=="next"){if(i<23)i++;else done=true;scrollTo(0,0)}
+if(a=="edit"){done=false;i=0}
+if(a=="new"){if(!b.dataset.ok){b.dataset.ok=1;b.textContent=L[lang].sure;return}A=[];C=[];i=0;done=false;started=false}
+render();
+});
+render();
+</script>
+</body>
+</html>
